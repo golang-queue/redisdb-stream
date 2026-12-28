@@ -6,8 +6,8 @@ github.com/Azure/go-ansiterm v0.0.0-20261013165250-51075c6ea6bc h1:58s5YzGPNAP7+
 github.com/Azure/go-ansiterm v0.0.0-20261013165250-51075c6ea6bc/go.mod h1:DMNF6Kxv+EcuUvVuNkvC3f+BjEEmc/Fn9aU+qiD8zpU=
 github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyUc+g=
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
-github.com/appleboy/com v1.2.2 h1:eLoAqD305sRVkudcQfsKOdqhIcd+PFCbXnLsGgO/K3E=
-github.com/appleboy/com v1.2.2/go.mod h1:RrVtZRIoYKWM2FD9TmURrytp0NUy/8OZq8SMXpQZQI8=
+github.com/appleboy/com v1.2.3 h1:2/9Sor5Uvk+gftLB+yDohmBfwKWGq/YAjCQuLG6Qd2s=
+github.com/appleboy/com v1.2.3/go.mod h1:VBjpTnCka9hwW6JA6e0U2Fv7Pn86W/ZQj822cr1shOE=
 github.com/bsm/ginkgo/v2 v2.12.0 h1:Ny8MWAHyOepLGlLKYmXG4IEkioBysk6GpaRTLC8zwWs=
 github.com/bsm/ginkgo/v2 v2.12.0/go.mod h1:SwYbGRRDovPVboqFv0tPTcG1sN61LM1Z4ARdbAV9g4c=
 github.com/bsm/gomega v1.27.10 h1:yeMWxP2pV2fG3FgAODIY8EiRE3dy0aeFYt4l7wh6yKA=
