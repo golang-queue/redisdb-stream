@@ -3,7 +3,7 @@ module github.com/golang-queue/redisdb-stream
 go 1.26.10
 
 require (
-	github.com/appleboy/com v1.2.2
+	github.com/appleboy/com v1.2.3
 	github.com/golang-queue/queue v0.6.2
 	github.com/redis/go-redis/v9 v9.23.0
 	github.com/stretchr/testify v1.12.1
